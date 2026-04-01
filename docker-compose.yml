@@ -1,0 +1,44 @@
+# Docker Compose for Finora
+version: '3.8'
+
+services:
+  finora-api:
+    build: .
+    container_name: finora-api
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      - DATABASE_URL=sqlite:///./finora.db
+      - SECRET_KEY=${SECRET_KEY:-your-secret-key-here}
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./data:/app/data
+      - ./finora.db:/app/finora.db
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+    networks:
+      - finora-network
+
+  finora-db:
+    image: sqlite:latest
+    container_name: finora-db
+    volumes:
+      - finora-db-data:/data
+    networks:
+      - finora-network
+    profiles:
+      - optional
+
+volumes:
+  finora-db-data:
+
+networks:
+  finora-network:
+    driver: bridge

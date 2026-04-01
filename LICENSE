@@ -1,0 +1,196 @@
+MIT License
+
+Copyright (c) 2026 Finora Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## ADDITIONAL TERMS FOR FINANCIAL DATA
+
+When using Finora in production to handle real financial data, you agree to:
+
+1. **Data Protection**: Implement appropriate security measures to protect user financial data
+2. **Privacy**: Comply with applicable privacy laws (GDPR, CCPA, etc.)
+3. **Liability**: Users acknowledge that Finora is provided "as-is" and is not liable for:
+   - Financial losses or incorrect calculations
+   - Data breaches or unauthorized access
+   - Integration failures with financial institutions
+   - Incorrect predictions or analysis
+
+4. **Disclaimer**: Finora is NOT:
+   - A financial advisor (use at your own discretion)
+   - A substitute for professional accounting advice
+   - Guaranteed to be accurate or complete
+   - Liable for tax implications or financial decisions made based on its analysis
+
+5. **User Responsibility**: Users are responsible for:
+   - Securing their own authentication credentials
+   - Verifying data accuracy
+   - Maintaining data backups
+   - Complying with financial regulations in their jurisdiction
+   - Consulting professionals for financial/legal advice
+
+---
+
+## THIRD-PARTY LICENSES
+
+Finora includes the following open-source projects:
+
+### Core Dependencies
+
+**FastAPI** (BSD 3-Clause)
+- Website: https://fastapi.tiangolo.com
+- License: https://github.com/tiangolo/fastapi/blob/master/LICENSE
+
+**SQLAlchemy** (MIT)
+- Website: https://www.sqlalchemy.org
+- License: https://github.com/sqlalchemy/sqlalchemy/blob/main/LICENSE
+
+**Pydantic** (MIT)
+- Website: https://pydantic-settings.readthedocs.io
+- License: https://github.com/pydantic/pydantic/blob/main/LICENSE
+
+**scikit-learn** (BSD 3-Clause)
+- Website: https://scikit-learn.org
+- License: https://github.com/scikit-learn/scikit-learn/blob/main/COPYING
+
+**pandas** (BSD 3-Clause)
+- Website: https://pandas.pydata.org
+- License: https://github.com/pandas-dev/pandas/blob/main/LICENSE
+
+**Uvicorn** (BSD 3-Clause)
+- Website: https://www.uvicorn.org
+- License: https://github.com/encode/uvicorn/blob/master/LICENSE.md
+
+**python-jose** (MIT)
+- Website: https://docs.python-jose.readthedocs.io
+- License: https://github.com/mpdavis/python-jose/blob/master/LICENSE
+
+**passlib** (BSD)
+- Website: https://passlib.readthedocs.io
+- License: https://github.com/gremlin/python-passlib/blob/master/LICENSE
+
+**bcrypt** (Apache 2.0)
+- Website: https://github.com/pyca/bcrypt
+- License: https://github.com/pyca/bcrypt/blob/main/LICENSE
+
+**cryptography** (Apache 2.0 / BSD)
+- Website: https://cryptography.io
+- License: https://github.com/pyca/cryptography/blob/main/LICENSE
+
+**pytest** (MIT)
+- Website: https://docs.pytest.org
+- License: https://github.com/pytest-dev/pytest/blob/main/LICENSE
+
+**pytest-cov** (MIT)
+- Website: https://github.com/pytest-dev/pytest-cov
+- License: https://github.com/pytest-dev/pytest-cov/blob/master/LICENSE
+
+**python-multipart** (Apache 2.0)
+- Website: https://github.com/Andrew-Chen-/python-multipart
+- License: https://github.com/Andrew-Chen-/python-multipart/blob/master/LICENSE
+
+**aiofiles** (Apache 2.0)
+- Website: https://github.com/Tinche/aiofiles
+- License: https://github.com/Tinche/aiofiles/blob/master/LICENSE
+
+**email-validator** (CC0 1.0 Universal)
+- Website: https://github.com/JoshData/python-email-validator
+- License: https://github.com/JoshData/python-email-validator/blob/main/LICENSE
+
+**python-dotenv** (BSD 3-Clause)
+- Website: https://github.com/theskumar/python-dotenv
+- License: https://github.com/theskumar/python-dotenv/blob/main/LICENSE
+
+### Development Dependencies
+
+**black** (MIT)
+- Website: https://github.com/psf/black
+- License: https://github.com/psf/black/blob/main/LICENSE
+
+**flake8** (MIT)
+- Website: https://flake8.pycqa.org
+- License: https://github.com/PyCQA/flake8/blob/main/LICENSE
+
+**mypy** (MIT)
+- Website: http://www.mypy-lang.org
+- License: https://github.com/python/mypy/blob/master/LICENSE
+
+**isort** (MIT)
+- Website: https://pycqa.github.io/isort
+- License: https://github.com/PyCQA/isort/blob/main/LICENSE
+
+**bandit** (Apache 2.0)
+- Website: https://bandit.readthedocs.io
+- License: https://github.com/PyCQA/bandit/blob/master/LICENSE
+
+**safety** (MIT)
+- Website: https://github.com/pyupio/safety
+- License: https://github.com/pyupio/safety/blob/master/LICENSE
+
+### Documentation Dependencies
+
+**mkdocs** (BSD 2-Clause)
+- Website: https://www.mkdocs.org
+- License: https://github.com/mkdocs/mkdocs/blob/master/LICENSE
+
+**mkdocs-material** (MIT)
+- Website: https://squidfunk.github.io/mkdocs-material
+- License: https://github.com/squidfunk/mkdocs-material/blob/master/LICENSE
+
+### Docker Base Image
+
+**Python 3.11-slim** (Python License)
+- Website: https://www.python.org
+- License: https://www.python.org/download/releases/3.0/license/
+
+---
+
+## FULL LICENSE TEXT
+
+See above for the MIT License. For questions about licensing, contact:
+license@finora.com
+
+---
+
+## CONTRIBUTING CODE
+
+By contributing to Finora, you agree that your contributions will be licensed
+under the same MIT license as the project.
+
+---
+
+## TRADEMARK
+
+"Finora" is a trademark of Finora Inc. Use of the trademark is governed by
+the Trademark Usage Guidelines.
+
+---
+
+## EXPORT CONTROL
+
+Finora is subject to export control laws, including the Export Administration
+Regulations (EAR). Diversion of Finora to prohibited countries or prohibited
+end users is prohibited.
+
+---
+
+**Last Updated**: February 17, 2026
+**License Version**: 1.0
